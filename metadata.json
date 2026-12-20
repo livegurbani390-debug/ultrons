@@ -1,0 +1,6 @@
+{
+  "name": "ULTRON AI",
+  "description": "A futuristic AI voice and chat assistant powered by real-time neural intelligence, supporting English, Hindi, Punjabi, and Hinglish.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
